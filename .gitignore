@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Common Editors / Temp files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build related accidental files
+.build/
+node_modules/
+dist/
+temp/
